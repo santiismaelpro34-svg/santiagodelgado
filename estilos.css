@@ -1,0 +1,29 @@
+td, th {
+		  border: black 1px solid;
+		  border-collapse: collapse;
+}
+body{
+background-color: #F57373;}
+h1, h2{
+color: blue;
+text-align:center;
+background-color:red;
+font-family: "arial", sans-serif;
+}
+p{
+font-family: "Times New Roman", serif;
+text-align: justify;
+}
+.contenedor{
+	width: 80%;
+	margin: auto;
+}
+table{
+width:70%;
+margin:auto;
+}
+ .imagen{
+ width: 60%;
+ margin-left:20%;
+
+ }
